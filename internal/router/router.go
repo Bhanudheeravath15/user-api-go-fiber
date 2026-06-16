@@ -3,8 +3,8 @@ package router
 
 import (
 	"github.com/gofiber/fiber/v2"
-	"github.com/yourusername/user-api/internal/handler"
-	"github.com/yourusername/user-api/internal/middleware"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/internal/handler"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/internal/middleware"
 	"go.uber.org/zap"
 )
 

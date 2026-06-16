@@ -12,12 +12,12 @@ import (
 	"github.com/gofiber/fiber/v2"
 	"github.com/gofiber/fiber/v2/middleware/recover"
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/yourusername/user-api/internal/config"
-	sqlcdb "github.com/yourusername/user-api/internal/db/sqlc"
-	"github.com/yourusername/user-api/internal/handler"
-	"github.com/yourusername/user-api/internal/repository"
-	"github.com/yourusername/user-api/internal/router"
-	"github.com/yourusername/user-api/internal/service"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/internal/config"
+	sqlcdb "github.com/Bhanudheeravath15/user-api-go-fiber/internal/db/sqlc"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/internal/handler"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/internal/repository"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/internal/router"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/internal/service"
 	"go.uber.org/zap"
 )
 

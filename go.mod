@@ -1,4 +1,4 @@
-module github.com/yourusername/user-api
+module github.com/Bhanudheeravath15/user-api-go-fiber
 
 go 1.25.0
 

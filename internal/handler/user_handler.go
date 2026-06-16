@@ -5,9 +5,9 @@ import (
 	"strconv"
 
 	"github.com/gofiber/fiber/v2"
-	"github.com/yourusername/user-api/internal/model"
-	"github.com/yourusername/user-api/internal/service"
-	appvalidator "github.com/yourusername/user-api/internal/validator"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/internal/model"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/internal/service"
+	appvalidator "github.com/Bhanudheeravath15/user-api-go-fiber/internal/validator"
 	"go.uber.org/zap"
 )
 

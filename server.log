@@ -1,0 +1,96 @@
+2026-06-16T15:15:52.739+0530	INFO	server/main.go:54	database connected successfully
+2026-06-16T15:15:52.739+0530	INFO	server/main.go:83	server starting	{"port": "8080"}
+
+ ┌───────────────────────────────────────────────────┐ 
+ │                  Fiber v2.52.13                   │ 
+ │               http://127.0.0.1:8080               │ 
+ │       (bound on host 0.0.0.0 and port 8080)       │ 
+ │                                                   │ 
+ │ Handlers ............ 12  Processes ........... 1 │ 
+ │ Prefork ....... Disabled  PID ............. 87104 │ 
+ └───────────────────────────────────────────────────┘ 
+
+2026-06-16T15:15:54.749+0530	INFO	middleware/logger.go:31	http request	{"request_id": "5e4d276a-671c-487e-a248-54bd75093611", "method": "GET", "path": "/health", "status": 200, "duration": "46.88µs", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+2026-06-16T15:15:54.754+0530	INFO	service/user_service.go:36	creating user	{"name": "Alice", "dob": "1990-05-10"}
+2026-06-16T15:15:54.757+0530	INFO	service/user_service.go:47	user created	{"id": 1}
+2026-06-16T15:15:54.757+0530	INFO	middleware/logger.go:31	http request	{"request_id": "425b0ae8-ee5d-4982-aaed-8dc5ed7dde6d", "method": "POST", "path": "/users", "status": 201, "duration": "3.10816ms", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+2026-06-16T15:15:54.764+0530	INFO	service/user_service.go:36	creating user	{"name": "Bob", "dob": "1995-08-20"}
+2026-06-16T15:15:54.765+0530	INFO	service/user_service.go:47	user created	{"id": 2}
+2026-06-16T15:15:54.765+0530	INFO	middleware/logger.go:31	http request	{"request_id": "b6ec294e-ce4c-4931-ab4f-2b360203fb29", "method": "POST", "path": "/users", "status": 201, "duration": "1.395362ms", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+2026-06-16T15:15:54.773+0530	INFO	service/user_service.go:36	creating user	{"name": "Carol", "dob": "1996-02-29"}
+2026-06-16T15:15:54.774+0530	INFO	service/user_service.go:47	user created	{"id": 3}
+2026-06-16T15:15:54.774+0530	INFO	middleware/logger.go:31	http request	{"request_id": "a960bf61-c164-42f2-a7c8-aef408f7de87", "method": "POST", "path": "/users", "status": 201, "duration": "999.944µs", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+2026-06-16T15:15:54.781+0530	INFO	middleware/logger.go:31	http request	{"request_id": "3f3e7936-68fc-4a14-8059-310b8aeafbb3", "method": "GET", "path": "/users/1", "status": 200, "duration": "488.94µs", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+2026-06-16T15:15:54.787+0530	INFO	middleware/logger.go:31	http request	{"request_id": "85f307f8-5d09-46ed-83f1-f2031ffaf285", "method": "GET", "path": "/users", "status": 200, "duration": "1.104118ms", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+2026-06-16T15:15:54.791+0530	INFO	service/user_service.go:65	updating user	{"id": 1, "name": "Alice Updated", "dob": "1991-03-15"}
+2026-06-16T15:15:54.793+0530	INFO	service/user_service.go:79	user updated	{"id": 1}
+2026-06-16T15:15:54.793+0530	INFO	middleware/logger.go:31	http request	{"request_id": "50de573a-d7fb-427e-93da-a98a964de7fe", "method": "PUT", "path": "/users/1", "status": 200, "duration": "1.614616ms", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+2026-06-16T15:15:54.798+0530	INFO	service/user_service.go:85	deleting user	{"id": 2}
+2026-06-16T15:15:54.799+0530	INFO	middleware/logger.go:31	http request	{"request_id": "f4318efc-ebe2-4213-9438-4fc0b0cf8c3c", "method": "DELETE", "path": "/users/2", "status": 204, "duration": "793.609µs", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+2026-06-16T15:15:54.804+0530	WARN	middleware/logger.go:31	http request	{"request_id": "78a2523d-9c84-4fd4-9116-31694f55e7f9", "method": "GET", "path": "/users/999", "status": 404, "duration": "219.561µs", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+github.com/yourusername/user-api/internal/router.Setup.ZapLogger.func3
+	/home/madhu/Kittu/user-api/internal/middleware/logger.go:31
+github.com/gofiber/fiber/v2.(*Ctx).Next
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/ctx.go:1040
+github.com/yourusername/user-api/internal/router.Setup.RequestID.func2
+	/home/madhu/Kittu/user-api/internal/middleware/request_id.go:25
+github.com/gofiber/fiber/v2.(*Ctx).Next
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/ctx.go:1040
+main.main.New.func4
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/middleware/recover/recover.go:43
+github.com/gofiber/fiber/v2.(*App).next
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/router.go:143
+github.com/gofiber/fiber/v2.(*App).handler
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/router.go:170
+github.com/valyala/fasthttp.(*Server).serveConn
+	/home/madhu/go/pkg/mod/github.com/valyala/fasthttp@v1.56.0/server.go:2385
+github.com/valyala/fasthttp.(*workerPool).workerFunc
+	/home/madhu/go/pkg/mod/github.com/valyala/fasthttp@v1.56.0/workerpool.go:225
+github.com/valyala/fasthttp.(*workerPool).getCh.func1
+	/home/madhu/go/pkg/mod/github.com/valyala/fasthttp@v1.56.0/workerpool.go:197
+2026-06-16T15:15:54.809+0530	WARN	middleware/logger.go:31	http request	{"request_id": "275ab26b-4442-4eca-9c25-b67abb8723fc", "method": "POST", "path": "/users", "status": 422, "duration": "33.073µs", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+github.com/yourusername/user-api/internal/router.Setup.ZapLogger.func3
+	/home/madhu/Kittu/user-api/internal/middleware/logger.go:31
+github.com/gofiber/fiber/v2.(*Ctx).Next
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/ctx.go:1040
+github.com/yourusername/user-api/internal/router.Setup.RequestID.func2
+	/home/madhu/Kittu/user-api/internal/middleware/request_id.go:25
+github.com/gofiber/fiber/v2.(*Ctx).Next
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/ctx.go:1040
+main.main.New.func4
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/middleware/recover/recover.go:43
+github.com/gofiber/fiber/v2.(*App).next
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/router.go:143
+github.com/gofiber/fiber/v2.(*App).handler
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/router.go:170
+github.com/valyala/fasthttp.(*Server).serveConn
+	/home/madhu/go/pkg/mod/github.com/valyala/fasthttp@v1.56.0/server.go:2385
+github.com/valyala/fasthttp.(*workerPool).workerFunc
+	/home/madhu/go/pkg/mod/github.com/valyala/fasthttp@v1.56.0/workerpool.go:225
+github.com/valyala/fasthttp.(*workerPool).getCh.func1
+	/home/madhu/go/pkg/mod/github.com/valyala/fasthttp@v1.56.0/workerpool.go:197
+2026-06-16T15:15:54.814+0530	INFO	middleware/logger.go:31	http request	{"request_id": "my-trace-12345", "method": "GET", "path": "/users/1", "status": 200, "duration": "233.625µs", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+2026-06-16T15:15:54.818+0530	WARN	middleware/logger.go:31	http request	{"request_id": "1188b20d-3748-49f9-958f-4f5ccce9bea2", "method": "GET", "path": "/users/abc", "status": 400, "duration": "8.4µs", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+github.com/yourusername/user-api/internal/router.Setup.ZapLogger.func3
+	/home/madhu/Kittu/user-api/internal/middleware/logger.go:31
+github.com/gofiber/fiber/v2.(*Ctx).Next
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/ctx.go:1040
+github.com/yourusername/user-api/internal/router.Setup.RequestID.func2
+	/home/madhu/Kittu/user-api/internal/middleware/request_id.go:25
+github.com/gofiber/fiber/v2.(*Ctx).Next
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/ctx.go:1040
+main.main.New.func4
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/middleware/recover/recover.go:43
+github.com/gofiber/fiber/v2.(*App).next
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/router.go:143
+github.com/gofiber/fiber/v2.(*App).handler
+	/home/madhu/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.13/router.go:170
+github.com/valyala/fasthttp.(*Server).serveConn
+	/home/madhu/go/pkg/mod/github.com/valyala/fasthttp@v1.56.0/server.go:2385
+github.com/valyala/fasthttp.(*workerPool).workerFunc
+	/home/madhu/go/pkg/mod/github.com/valyala/fasthttp@v1.56.0/workerpool.go:225
+github.com/valyala/fasthttp.(*workerPool).getCh.func1
+	/home/madhu/go/pkg/mod/github.com/valyala/fasthttp@v1.56.0/workerpool.go:197
+2026-06-16T15:15:54.824+0530	INFO	middleware/logger.go:31	http request	{"request_id": "779ce47f-7424-47ab-ae19-0475d326cf42", "method": "GET", "path": "/users", "status": 200, "duration": "435.317µs", "ip": "127.0.0.1", "user_agent": "curl/8.5.0"}
+2026-06-16T15:16:12.368+0530	INFO	server/main.go:93	shutting down server...
+2026-06-16T15:16:12.468+0530	INFO	server/main.go:97	server stopped cleanly

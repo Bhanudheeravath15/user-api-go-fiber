@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/yourusername/user-api/pkg/age"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/pkg/age"
 )
 
 func TestCalculate(t *testing.T) {

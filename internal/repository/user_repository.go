@@ -7,7 +7,7 @@ import (
 	"context"
 
 	"github.com/jackc/pgx/v5/pgtype"
-	sqlcdb "github.com/yourusername/user-api/internal/db/sqlc"
+	sqlcdb "github.com/Bhanudheeravath15/user-api-go-fiber/internal/db/sqlc"
 )
 
 // UserRepository is a thin wrapper around SQLC queries.

@@ -9,10 +9,10 @@ import (
 	"math"
 
 	"github.com/jackc/pgx/v5"
-	sqlcdb "github.com/yourusername/user-api/internal/db/sqlc"
-	"github.com/yourusername/user-api/internal/model"
-	"github.com/yourusername/user-api/internal/repository"
-	"github.com/yourusername/user-api/pkg/age"
+	sqlcdb "github.com/Bhanudheeravath15/user-api-go-fiber/internal/db/sqlc"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/internal/model"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/internal/repository"
+	"github.com/Bhanudheeravath15/user-api-go-fiber/pkg/age"
 	"go.uber.org/zap"
 )
 
